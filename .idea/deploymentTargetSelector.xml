@@ -8,10 +8,10 @@
       <SelectionState runConfigName="elTotalSeActualizaAlAgregarItem()">
         <option name="selectionMode" value="DROPDOWN" />
       </SelectionState>
-      <SelectionState runConfigName="mensajePedidoVacioVisibleAlInicio()">
+      <SelectionState runConfigName="tituloDeLaAppEsVisibleAlInicio()">
         <option name="selectionMode" value="DROPDOWN" />
       </SelectionState>
-      <SelectionState runConfigName="todosLosItemsDelMenuSonVisibles()">
+      <SelectionState runConfigName="botonRealizarPedidoApareceAlAgregarItem()">
         <option name="selectionMode" value="DROPDOWN" />
       </SelectionState>
     </selectionStates>
